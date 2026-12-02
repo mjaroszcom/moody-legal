@@ -49,7 +49,7 @@ hr { border: 0; border-top: 1px solid rgba(255,255,255,0.1); margin: 40px 0; }
 <div class="container">
 
 <h1>Privacy Policy</h1>
-<p class="subtitle">Moody — Effective: July 18, 2026</p>
+<p class="subtitle">Moody — Effective: December 2, 2026</p>
 
 <p>Moody is a teleprompter app for iOS that lets you record videos while reading scripts. This Privacy Policy explains what information the app accesses, how it is used, and what stays private.</p>
 
@@ -59,7 +59,7 @@ hr { border: 0; border-top: 1px solid rgba(255,255,255,0.1); margin: 40px 0; }
   <li><strong>Microphone</strong> — used solely to capture audio for your recordings and to detect when you are speaking (voice-activated scrolling).</li>
   <li><strong>Photo Library</strong> — used only when you choose to save a recording.</li>
 </ul>
-<p>Your recordings never leave your device — camera and microphone data is not uploaded, transmitted, or shared with anyone.</p>
+<p>Your recordings stay on your device — camera and microphone data is not uploaded, transmitted, or shared with anyone, with one exception that only happens when you ask for it: if you add captions to a recording, its audio (never the video) is sent to be transcribed, as described under Captions below.</p>
 
 <h2>Data Storage</h2>
 <ul>
@@ -71,11 +71,14 @@ hr { border: 0; border-top: 1px solid rgba(255,255,255,0.1); margin: 40px 0; }
 <h2>Whisper Guide (Text-to-Speech)</h2>
 <p>When you use the Whisper guide, the text of the current script step is sent over an encrypted connection to our server, which passes it to <a href="https://elevenlabs.io/privacy">ElevenLabs</a> to generate the spoken audio. We do not store or log your text, and it is not linked to your identity. The generated audio is cached on your device. A random identifier (not tied to you or your device hardware) is used solely to enforce fair-use daily limits. If you never play the guide, no script text ever leaves your device.</p>
 
+<h2>Captions (Speech-to-Text)</h2>
+<p>When you add captions to a recording, the audio of that recording is sent over an encrypted connection to our server, which passes it to <a href="https://elevenlabs.io/privacy">ElevenLabs</a> to be turned into text with the time of each word. The video is not sent. We do not store or log the audio or the text, and they are not linked to your identity. The app tells you this the first time you add captions. A random identifier (not tied to you or your device hardware) is used solely to enforce fair-use limits. The words that are highlighted are picked on your device. If you never add captions, no audio from your recordings ever leaves your device.</p>
+
 <h2>Analytics</h2>
 <p>Moody uses Mixpanel to collect anonymous usage analytics — which features are used (for example, that a recording was completed or a purchase was made) and basic session information. This is tied to a random per-install identifier, not to your name, email, or any account. We never collect the content of your scripts or recordings. Analytics are not used for advertising and Moody does not track you across other companies' apps or websites.</p>
 
 <h2>Third-Party Services</h2>
-<p>Beyond the services described above (ElevenLabs for guide audio, Mixpanel for anonymous analytics) and App Store transactions handled by Apple, Moody does not include any advertising networks or tracking SDKs.</p>
+<p>Beyond the services described above (ElevenLabs for guide audio and caption transcription, Mixpanel for anonymous analytics) and App Store transactions handled by Apple, Moody does not include any advertising networks or tracking SDKs.</p>
 
 <h2>Subscriptions</h2>
 <p>Subscriptions and purchases are processed entirely by Apple through the App Store. Moody does not collect, store, or transmit any payment information. Subscription management (cancellation, refund requests) is handled via your Apple ID settings.</p>
