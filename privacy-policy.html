@@ -49,36 +49,44 @@ hr { border: 0; border-top: 1px solid rgba(255,255,255,0.1); margin: 40px 0; }
 <div class="container">
 
 <h1>Privacy Policy</h1>
-<p class="subtitle">Moody — Effective: December 2, 2026</p>
+<p class="subtitle">Moody — Effective: December 6, 2026</p>
 
 <p>Moody is a teleprompter app for iOS that lets you record videos while reading scripts. This Privacy Policy explains what information the app accesses, how it is used, and what stays private.</p>
 
 <h2>Information We Access</h2>
 <ul>
   <li><strong>Camera</strong> — used solely to capture video while you record.</li>
-  <li><strong>Microphone</strong> — used solely to capture audio for your recordings and to detect when you are speaking (voice-activated scrolling).</li>
+  <li><strong>Microphone</strong> — used solely to capture audio for your recordings, to detect when you are speaking (voice-activated scrolling), and, with voice detection, to follow the words of your script as you read them.</li>
+  <li><strong>Speech Recognition</strong> — used only for voice detection, to tell where in your script you are. iOS asks for your permission first.</li>
   <li><strong>Photo Library</strong> — used only when you choose to save a recording.</li>
 </ul>
-<p>Your recordings stay on your device — camera and microphone data is not uploaded, transmitted, or shared with anyone, with one exception that only happens when you ask for it: if you add captions to a recording, its audio (never the video) is sent to be transcribed, as described under Captions below.</p>
+<p>Your recordings stay on your device — camera and microphone data is not uploaded, transmitted, or shared with anyone, with two exceptions, described below: if you add captions to a recording, its audio (never the video) is sent to be transcribed (see Captions), and with voice detection, depending on your script's language, Apple may process what you say to recognise it (see Voice Detection).</p>
 
 <h2>Data Storage</h2>
 <ul>
-  <li>Scripts and app preferences are stored locally on your device.</li>
+  <li>Scripts and app preferences are stored on your device.</li>
+  <li>If iCloud is on for Moody, your scripts and the caption presets you save are also kept in your own private iCloud storage (Apple CloudKit), so they appear on your other devices signed in to the same Apple Account. Only you can access them; we cannot. Recordings and other preferences are not synced.</li>
   <li>Recorded videos are saved to your Photos library — Moody does not retain copies.</li>
-  <li>Moody has no accounts and no cloud sync of your content.</li>
+  <li>Moody has no accounts of its own.</li>
 </ul>
 
 <h2>Whisper Guide (Text-to-Speech)</h2>
-<p>When you use the Whisper guide, the text of the current script step is sent over an encrypted connection to our server, which passes it to <a href="https://elevenlabs.io/privacy">ElevenLabs</a> to generate the spoken audio. We do not store or log your text, and it is not linked to your identity. The generated audio is cached on your device. A random identifier (not tied to you or your device hardware) is used solely to enforce fair-use daily limits. If you never play the guide, no script text ever leaves your device.</p>
+<p>When you use the Whisper guide, the text of the current script step is sent over an encrypted connection to our server, which passes it to <a href="https://elevenlabs.io/privacy">ElevenLabs</a> to generate the spoken audio. We do not store or log your text, and it is not linked to your identity. The generated audio is cached on your device. A random identifier (not tied to you or your device hardware) is used solely to enforce fair-use daily limits. If you never play the guide, no script text is sent to ElevenLabs. (Saved scripts are also kept in your own iCloud if sync is on; see Data Storage.)</p>
+
+<h2>Voice Detection (Speech Recognition)</h2>
+<p>With voice detection on, the script follows your words as you read. Moody uses Apple's speech recognition for this. When your iPhone supports on-device recognition for the script's language, it runs entirely on your iPhone and no audio leaves it. Otherwise the audio is sent to Apple to be recognised, under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. The app passes the audio to Apple's speech recognition and uses the words it returns only on your device, while the prompter runs, to find your place in the script, and then discards them. Neither the audio nor the recognised text is sent to Moody's servers or stored by us. You can turn voice detection off in Moody's Settings (Continuous scrolling) or withdraw the Speech Recognition permission in iOS Settings at any time.</p>
 
 <h2>Captions (Speech-to-Text)</h2>
-<p>When you add captions to a recording, the audio of that recording is sent over an encrypted connection to our server, which passes it to <a href="https://elevenlabs.io/privacy">ElevenLabs</a> to be turned into text with the time of each word. The video is not sent. We do not store or log the audio or the text, and they are not linked to your identity. The app tells you this the first time you add captions. A random identifier (not tied to you or your device hardware) is used solely to enforce fair-use limits. The words that are highlighted are picked on your device. If you never add captions, no audio from your recordings ever leaves your device.</p>
+<p>When you add captions to a recording, the audio of that recording is sent over an encrypted connection to our server, which passes it to <a href="https://elevenlabs.io/privacy">ElevenLabs</a> to be turned into text with the time of each word. The video is not sent. We do not store or log the audio or the text, and they are not linked to your identity. Before your first captions, the app tells you this and sends nothing until you tap Continue. A random identifier (not tied to you or your device hardware) is used solely to enforce fair-use limits. The words that are highlighted are picked on your device. If you never add captions, no audio from your recordings is sent to ElevenLabs. (With voice detection on, Apple may process the audio while you record, as described above.)</p>
 
 <h2>Analytics</h2>
 <p>Moody uses Mixpanel to collect anonymous usage analytics — which features are used (for example, that a recording was completed or a purchase was made) and basic session information. This is tied to a random per-install identifier, not to your name, email, or any account. We never collect the content of your scripts or recordings. Analytics are not used for advertising and Moody does not track you across other companies' apps or websites.</p>
 
+<h2>Ad Measurement (Meta)</h2>
+<p>Moody includes Meta's SDK so we can tell whether our ads on Facebook and Instagram bring people to the app. It sends Meta app events: that the app was installed and opened, that a recording was completed, and that a trial started or a purchase was made (with the product and price). These events carry an identifier generated by the SDK and basic device information (such as the device model, iOS version and language). Moody never asks for permission to track you, so your device's advertising identifier (IDFA) is not collected, and nothing sent to Meta includes your name, email, or the content of your scripts or recordings. Meta processes this data under <a href="https://www.facebook.com/privacy/policy/">Meta's Privacy Policy</a>; install attribution also uses Apple's privacy-preserving SKAdNetwork.</p>
+
 <h2>Third-Party Services</h2>
-<p>Beyond the services described above (ElevenLabs for guide audio and caption transcription, Mixpanel for anonymous analytics) and App Store transactions handled by Apple, Moody does not include any advertising networks or tracking SDKs.</p>
+<p>Beyond the services described above (ElevenLabs for guide audio and caption transcription, Mixpanel for anonymous analytics, Meta for ad measurement, Apple for iCloud sync, speech recognition and App Store transactions), Moody does not include any other third-party code that collects data and does not show ads.</p>
 
 <h2>Subscriptions</h2>
 <p>Subscriptions and purchases are processed entirely by Apple through the App Store. Moody does not collect, store, or transmit any payment information. Subscription management (cancellation, refund requests) is handled via your Apple ID settings.</p>
@@ -87,7 +95,7 @@ hr { border: 0; border-top: 1px solid rgba(255,255,255,0.1); margin: 40px 0; }
 <p>Moody is not directed at children under 13. We do not knowingly collect any personal information from children.</p>
 
 <h2>Your Rights</h2>
-<p>Your content stays on your device, and you control it entirely — to delete all Moody data, simply uninstall the app. Analytics data is anonymous and cannot be traced back to you. For any privacy question or request, email us at the address below.</p>
+<p>You control your content entirely. Uninstalling the app deletes everything Moody keeps on your device. Scripts and caption presets synced to iCloud stay in your iCloud until you delete them: delete one in Moody and it is removed from your other devices and from iCloud, or delete all of Moody's iCloud data in iOS Settings under your Apple Account, iCloud, Manage Storage, which also removes the synced scripts and caption presets from your devices. Analytics data is anonymous and cannot be traced back to you. For any privacy question or request, email us at the address below.</p>
 
 <h2>Changes to This Policy</h2>
 <p>If we update this Privacy Policy, the effective date above will change. Continued use of the app after a change constitutes acceptance of the updated policy.</p>
